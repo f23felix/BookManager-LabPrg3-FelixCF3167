@@ -1,0 +1,4 @@
+/config/database.local.php
+/database/*.sql
+*.log
+.DS_Store
